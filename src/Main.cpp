@@ -427,8 +427,8 @@ int main(int argc, const char *argv[])
                 dqn_agent.reward_alpha  = std::stof(configs["reward_alpha"]);
             if (configs.contains("reward_beta"))
                 dqn_agent.reward_beta   = std::stof(configs["reward_beta"]);
-            if (configs.contains("reward_gamma"))
-                dqn_agent.reward_gamma  = std::stof(configs["reward_gamma"]);
+            if (configs.contains("reward_ema_gamma"))
+                dqn_agent.reward_ema_gamma = std::stof(configs["reward_ema_gamma"]);
             // ── Training hyperparameters ──────────────────────────────────────
             if (configs.contains("lr"))
                 dqn_agent.lr            = std::stof(configs["lr"]);
@@ -442,12 +442,12 @@ int main(int argc, const char *argv[])
                 dqn_agent.epsilon_decay = std::stof(configs["epsilon_decay"]);
             // ── Print active config ───────────────────────────────────────────
             printf("[DQN] lr=%.0e  γ_disc=%.2f  bs=%d  buf=%d  "
-                   "ε_decay=%.4f  α_r=%.1f  β_r=%.2f  γ_r=%.2f\n",
+                   "ε_decay=%.4f  α_r=%.1f  β_r=%.2f  γ_ema=%.3f\n",
                    dqn_agent.lr, dqn_agent.gamma,
                    dqn_agent.batch_size, dqn_agent.buf_capacity,
                    dqn_agent.epsilon_decay,
                    dqn_agent.reward_alpha, dqn_agent.reward_beta,
-                   dqn_agent.reward_gamma);
+                   dqn_agent.reward_ema_gamma);
             dqn_agent.load_weights(weights_path.c_str());
             dqn_ptr = &dqn_agent;
         }

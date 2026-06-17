@@ -18,8 +18,11 @@
  *
  * Actions: 0 = DRAM, 1 = SCM
  *
- * Reward (RL-APP §3):
- *   R = α*(1/L) - β*I_nvm_w - γ*I_evict
+ * Reward:
+ *   R_t = α·(1/L_t) − β·log(1 + E_t/(H_t+δ))
+ *   E_t = EMA of per-step DRAM eviction events  (decay = ema_gamma)
+ *   H_t = EMA of per-step DRAM-served accesses  (decay = ema_gamma)
+ *   δ   = 1.0 (numerical stability)
  */
 
 #include <cmath>
@@ -84,14 +87,10 @@ public:
     int   target_freq   = 100;     // sync target net every N train steps
     int   min_buf_size  = 200;     // start training once buffer reaches this
 
-    // Reward weights (RL-APP §3)
-    // γ=0: eviction cost is already captured implicitly in future latency
-    // rewards (evicted page → SCM on next access → low α/L).  Keeping an
-    // explicit eviction penalty double-counts the cost and pushes the agent
-    // into a "never use DRAM" local minimum on small-working-set workloads.
-    float reward_alpha = 100.0f;  // latency reward  (α/L gives ~1.0 for DRAM)
-    float reward_beta  = 0.5f;    // NVM-write penalty
-    float reward_gamma = 0.0f;    // eviction penalty (removed: implicit in latency)
+    // Reward weights
+    float reward_alpha    = 100.0f;  // α: latency reward scale (α/L ≈ 1.0 for DRAM)
+    float reward_beta     = 0.5f;    // β: eviction-pressure penalty weight
+    float reward_ema_gamma = 0.99f;  // EMA decay for E_t and H_t (≈100-step window)
 
     // ── Statistics ────────────────────────────────────────────────────────
     long total_decisions = 0;
@@ -139,6 +138,10 @@ private:
     float bW2[H2][H1],  bb2[H2];
     float bW3[OUT][H2], bb3[OUT];
 
+    // ── EMA state for reward pressure signal ─────────────────────────────
+    float ema_evict = 0.0f;   // E_t: EMA of eviction events
+    float ema_hit   = 0.0f;   // H_t: EMA of DRAM-served accesses
+
     std::mt19937 rng{42};
 
 public:
@@ -168,7 +171,7 @@ public:
 
     // ── Called when a request completes ───────────────────────────────────
     void complete(long vaddr, long latency,
-                  bool /*fault*/, bool evicted,
+                  bool /*fault*/, bool evicted, bool served_by_dram,
                   const DQNState& next_s) {
         auto it = pending.find(vaddr);
         if (it == pending.end()) return;
@@ -177,12 +180,13 @@ public:
         const int    a_t = it->second.a;
         pending.erase(it);
 
-        // R = α/L - β·I_nvm_w - γ·I_evict
+        // Update EMA pressure signals
+        ema_evict = reward_ema_gamma * ema_evict + (1.f - reward_ema_gamma) * float(evicted);
+        ema_hit   = reward_ema_gamma * ema_hit   + (1.f - reward_ema_gamma) * float(served_by_dram);
+
+        // R_t = α/L_t − β·log(1 + E_t/(H_t+δ))
         float reward = (latency > 0) ? reward_alpha / float(latency) : 0.0f;
-        if (a_t == 1 && int(next_s.f[0]) == 1)   // SCM write → I_nvm_w
-            reward -= reward_beta;
-        if (evicted)                               // eviction → I_evict
-            reward -= reward_gamma;
+        reward -= reward_beta * std::log1p(ema_evict / (ema_hit + 1.0f));
 
         // Store transition in replay buffer
         Transition t;
@@ -203,6 +207,8 @@ public:
     void new_episode() {
         ++episodes;
         epsilon = std::max(0.0f, epsilon - epsilon_decay);
+        ema_evict = 0.0f;
+        ema_hit   = 0.0f;
     }
 
     void clear_pending() { pending.clear(); }

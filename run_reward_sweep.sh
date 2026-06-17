@@ -1,21 +1,23 @@
 #!/bin/bash
-# Reward parameter fine sweep
-# Sweeps reward_beta and reward_gamma_r in [0.0, 0.1] step 0.01
+# Reward-EMA parameter fine sweep
+# Sweeps reward_beta and reward_ema_gamma for the current DQN reward:
+#   r_t = alpha/latency - beta*log1p(EMA(evict)/(EMA(dram_served)+1))
 # All other hyperparameters fixed at Phase-1 best values.
 #
 # Usage: ./run_reward_sweep.sh
-# Output: results/reward_sweep/rs_<id>/450.soplex.{stats,log}
+# Output: results/reward_sweep_ema/rs_<id>/<workload>.{stats,log}
 
 set -uo pipefail
 
 RAMULATOR="./ramulator"
 TRACE_DIR="./cputraces_decompressed"
-RESULT_DIR="./results/reward_sweep_omnetpp"
+RESULT_DIR="./results/reward_sweep_ema"
 CFG_DIR="./configs/reward_sweep"
 TUNE_WL="471.omnetpp"
+NCONFIGS=55
 
 NCORES=$(sysctl -n hw.logicalcpu 2>/dev/null || nproc)
-MAX_JOBS=$((NCORES > 121 ? 121 : NCORES))
+MAX_JOBS=$((NCORES > NCONFIGS ? NCONFIGS : NCORES))
 echo "Cores: ${NCORES}  max_jobs: ${MAX_JOBS}"
 
 throttle() {
@@ -35,7 +37,9 @@ if [ ! -f "$RAMULATOR" ]; then
 fi
 
 # ── Generate configs if needed ────────────────────────────────────────────────
-if [ ! -d "$CFG_DIR" ] || [ "$(ls ${CFG_DIR}/rs_*.cfg 2>/dev/null | wc -l)" -lt 121 ]; then
+if [ ! -d "$CFG_DIR" ] || \
+   [ "$(ls ${CFG_DIR}/rs_*.cfg 2>/dev/null | wc -l)" -ne "$NCONFIGS" ] || \
+   ! grep -q "reward_ema_gamma" "${CFG_DIR}/manifest.csv" 2>/dev/null; then
     echo "Generating reward sweep configs..."
     python3 gen_reward_sweep_configs.py || { echo "Config gen failed"; exit 1; }
 fi
@@ -44,9 +48,9 @@ fi
 mkdir -p "$TRACE_DIR"
 [ -f "${TRACE_DIR}/${TUNE_WL}" ] || gunzip -c "cputraces/${TUNE_WL}.gz" > "${TRACE_DIR}/${TUNE_WL}"
 
-# ── Run sweep (121 experiments) ───────────────────────────────────────────────
+# ── Run sweep ─────────────────────────────────────────────────────────────────
 echo ""
-echo "=== Reward sweep: β×γ_r ∈ [0.0, 0.1] step 0.01  (121 experiments) ==="
+echo "=== Reward-EMA sweep: β × γ_ema  (${NCONFIGS} experiments) ==="
 echo "    $(date)"
 
 total=0; launched=0; skipped=0
@@ -80,5 +84,5 @@ wait
 echo "=== Sweep done. $(date) ==="
 
 # ── Quick results check ───────────────────────────────────────────────────────
-done_count=$(ls ${RESULT_DIR}/rs_*/450.soplex.stats 2>/dev/null | wc -l)
-echo "Completed: ${done_count}/121"
+done_count=$(ls ${RESULT_DIR}/rs_*/${TUNE_WL}.stats 2>/dev/null | wc -l)
+echo "Completed: ${done_count}/${NCONFIGS}"

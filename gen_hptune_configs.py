@@ -9,13 +9,12 @@ Hyper-parameters tuned (7 factors, 3 levels each):
   batch_size    : replay batch size            {32, 64, 128}
   buf_cap       : experience buffer capacity   {1000, 5000, 10000}
   reward_alpha  : latency reward coefficient   {10, 100, 1000}
-  reward_beta   : NVM-write penalty            {0.0, 0.25, 0.5}
-  reward_gamma_r: eviction penalty             {0.0, 0.1, 0.5}
+  reward_beta   : eviction-pressure weight     {0.0, 0.05, 0.10}
+  reward_ema_gamma: EMA decay for pressure      {0.90, 0.95, 0.99}
 
 Reward function:
-  r = reward_alpha / latency
-      - reward_beta  * (is_nvm_write)
-      - reward_gamma_r * (is_eviction)
+  r_t = reward_alpha / latency
+        - reward_beta * log1p(E_t / (H_t + 1.0))
 
 Fixed (not tuned):
   reward_alpha is NO LONGER fixed — it is tuned above.
@@ -56,8 +55,8 @@ LEVELS = {
     "batch_size"     : [32,    64,    128],
     "buf_cap"        : [1000,  5000,  10000],
     "reward_alpha"   : [10.0,  100.0, 1000.0],
-    "reward_beta"    : [0.00,  0.25,  0.50],
-    "reward_gamma_r" : [0.00,  0.10,  0.50],
+    "reward_beta"    : [0.00,  0.05,  0.10],
+    "reward_ema_gamma": [0.90, 0.95,  0.99],
 }
 
 FACTORS = list(LEVELS.keys())   # fixed order → matches OA column order
@@ -69,7 +68,7 @@ FACTORS = list(LEVELS.keys())   # fixed order → matches OA column order
 #   0:a → lr          3:d    → buf_cap
 #   1:b → gamma       4:a+b  → reward_alpha
 #   2:c → batch_size  5:a+2b → reward_beta
-#                     6:b+c  → reward_gamma_r
+#                     6:b+c  → reward_ema_gamma
 
 def build_L81():
     rows = []
@@ -134,7 +133,7 @@ num_episodes = 100
 # Tuned hyperparameters (L81 run {i:02d})
 reward_alpha   = {hp['reward_alpha']:.1f}
 reward_beta    = {hp['reward_beta']}
-reward_gamma   = {hp['reward_gamma_r']}
+reward_ema_gamma = {hp['reward_ema_gamma']}
 lr             = {hp['lr']:.0e}
 gamma          = {hp['gamma']}
 batch_size     = {int(hp['batch_size'])}
@@ -153,18 +152,18 @@ buf_capacity   = {int(hp['buf_cap'])}
         "buf_cap"       : int(hp["buf_cap"]),
         "reward_alpha"  : hp["reward_alpha"],
         "reward_beta"   : hp["reward_beta"],
-        "reward_gamma_r": hp["reward_gamma_r"],
+        "reward_ema_gamma": hp["reward_ema_gamma"],
     })
 
     print(f"  hp_{i:02d}: lr={hp['lr']:.0e}  γ={hp['gamma']}  "
           f"bs={int(hp['batch_size'])}  buf={int(hp['buf_cap'])}  "
           f"α={hp['reward_alpha']:.0f}  β={hp['reward_beta']}  "
-          f"γ_r={hp['reward_gamma_r']}")
+          f"γ_ema={hp['reward_ema_gamma']}")
 
 manifest_path = f"{OUT_DIR}/manifest.csv"
 with open(manifest_path, "w", newline="") as f:
     fieldnames = ["id","lr","gamma","batch_size","buf_cap",
-                  "reward_alpha","reward_beta","reward_gamma_r"]
+                  "reward_alpha","reward_beta","reward_ema_gamma"]
     w = csv.DictWriter(f, fieldnames=fieldnames)
     w.writeheader()
     w.writerows(manifest_rows)

@@ -3,7 +3,7 @@
 #
 # Methodology: Sibyl-style cross-validation with DoE (L81 Taguchi OA)
 #   Phase 1 : L81 OA on soplex (81 × 100 ep)
-#             → best {lr, γ_disc, batch, buf, reward_alpha, reward_beta, reward_gamma_r}
+#             → best {lr, γ_disc, batch, buf, reward_alpha, reward_beta, reward_ema_gamma}
 #   Phase 2 : Validate best config on 7 workloads
 #
 #   Tuning workload : 450.soplex  (randomly selected, 1/8)
@@ -45,7 +45,9 @@ if [ ! -f "$RAMULATOR" ]; then
     fi
 fi
 
-if [ ! -d "$HPTUNE_CFG_DIR" ] || [ "$(ls "${HPTUNE_CFG_DIR}"/hp_*.cfg 2>/dev/null | wc -l)" -lt 81 ]; then
+if [ ! -d "$HPTUNE_CFG_DIR" ] || \
+   [ "$(ls "${HPTUNE_CFG_DIR}"/hp_*.cfg 2>/dev/null | wc -l)" -lt 81 ] || \
+   ! grep -q "reward_ema_gamma" "${HPTUNE_CFG_DIR}/manifest.csv" 2>/dev/null; then
     echo "Generating L81 configs..."
     python3 gen_hptune_configs.py || { echo "Config gen failed"; exit 1; }
 fi
