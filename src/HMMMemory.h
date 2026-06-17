@@ -461,7 +461,9 @@ private:
                        info.pt->dram_capacity / PAGE_SIZE,
                        HMMMemory::get_queue_depth(info.dc),
                        HMMMemory::get_queue_depth(info.sc));
-                info.dqn->complete(info.vaddr, latency, info.fault, info.evicted, ns);
+                bool served_by_dram = (info.pt->get_device(info.vaddr) == 0);
+                info.dqn->complete(info.vaddr, latency, info.fault,
+                                   info.evicted, served_by_dram, ns);
             }
         };
     }

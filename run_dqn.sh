@@ -2,7 +2,7 @@
 # Run DQN policy — 4 DRAM sizes × 8 workloads = 32 experiments, 400 episodes each
 #
 # Hyperparameters baked into configs/HMM-{8,16,32,64}MB.cfg:
-#   lr=1e-4  γ=0.9  batch=32  buf=5000  α=10  β=0  γ_r=0.01
+#   lr=1e-4  γ=0.9  batch=32  buf=5000  α=10  β=0.05  γ_ema=0.99
 #
 # Usage:
 #   ./run_dqn.sh            # skip already-done experiments
@@ -73,7 +73,7 @@ echo ""
 
 # ── Run DQN ───────────────────────────────────────────────────────────────────
 echo "=== Launching DQN experiments (400 episodes each) ==="
-echo "    Hyperparameters: lr=1e-4  γ=0.9  batch=32  buf=5000  α=10  β=0  γ_r=0.01"
+echo "    Hyperparameters: lr=1e-4  γ=0.9  batch=32  buf=5000  α=10  β=0.05  γ_ema=0.99"
 echo "    $(date)"
 echo ""
 
