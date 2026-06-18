@@ -1,0 +1,24 @@
+
+=== Episode 1/1  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+CPU heartbeat, cycles: 300000000 
+CPU heartbeat, cycles: 350000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6351887
+  DRAM requests  : 1624267
+  SCM  requests  : 4718758
+  Page faults    : 0
+  Total cycles   : 132346551
+  ep1  : DRAM=1624267  SCM=4718758  faults=0  cycles=132346551
+DEBUG: before printall
+DEBUG: after printall
+DEBUG: after delete
+Simulation done. Statistics written to ./results/hmm-8MB/dram-first/462.libquantum.stats

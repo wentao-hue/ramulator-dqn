@@ -1,0 +1,6186 @@
+[DQN] lr=1e-04  γ_disc=0.90  bs=32  buf=5000  ε_decay=0.0100  α_r=10.0  β_r=0.00  γ_r=0.01
+INFO: no weights at dqn_weights_DDR4_HMM_32MB_436.cactusADM.bin, starting fresh
+
+=== Episode 1/400  epsilon=1.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 602455
+  SCM  requests  : 601513
+  Page faults    : 0
+  Total cycles   : 49773990
+  ep1  : DRAM=602455  SCM=601513  faults=0  cycles=49773990
+
+=== Episode 2/400  epsilon=0.990 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 605608
+  SCM  requests  : 598360
+  Page faults    : 0
+  Total cycles   : 50292180
+  ep2  : DRAM=605608  SCM=598360  faults=0  cycles=50292180
+
+=== Episode 3/400  epsilon=0.980 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 590914
+  SCM  requests  : 613054
+  Page faults    : 0
+  Total cycles   : 50889551
+  ep3  : DRAM=590914  SCM=613054  faults=0  cycles=50889551
+
+=== Episode 4/400  epsilon=0.970 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 616668
+  SCM  requests  : 587300
+  Page faults    : 0
+  Total cycles   : 49828659
+  ep4  : DRAM=616668  SCM=587300  faults=0  cycles=49828659
+
+=== Episode 5/400  epsilon=0.960 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 626275
+  SCM  requests  : 577693
+  Page faults    : 0
+  Total cycles   : 49356444
+  ep5  : DRAM=626275  SCM=577693  faults=0  cycles=49356444
+
+=== Episode 6/400  epsilon=0.950 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 640757
+  SCM  requests  : 563211
+  Page faults    : 0
+  Total cycles   : 48886153
+  ep6  : DRAM=640757  SCM=563211  faults=0  cycles=48886153
+
+=== Episode 7/400  epsilon=0.940 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 639066
+  SCM  requests  : 564902
+  Page faults    : 0
+  Total cycles   : 48836244
+  ep7  : DRAM=639066  SCM=564902  faults=0  cycles=48836244
+
+=== Episode 8/400  epsilon=0.930 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 656203
+  SCM  requests  : 547765
+  Page faults    : 0
+  Total cycles   : 48061020
+  ep8  : DRAM=656203  SCM=547765  faults=0  cycles=48061020
+
+=== Episode 9/400  epsilon=0.920 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 658045
+  SCM  requests  : 545923
+  Page faults    : 0
+  Total cycles   : 47699988
+  ep9  : DRAM=658045  SCM=545923  faults=0  cycles=47699988
+
+=== Episode 10/400  epsilon=0.910 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 638182
+  SCM  requests  : 565786
+  Page faults    : 0
+  Total cycles   : 48866349
+  ep10 : DRAM=638182  SCM=565786  faults=0  cycles=48866349
+  [CKPT eval ep10]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1108418
+  SCM  requests  : 95550
+  Page faults    : 0
+  Total cycles   : 35301411
+  [CKPT ep10] new best cycles=35301411
+
+=== Episode 11/400  epsilon=0.900 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 669571
+  SCM  requests  : 534397
+  Page faults    : 0
+  Total cycles   : 47286237
+  ep11 : DRAM=669571  SCM=534397  faults=0  cycles=47286237
+
+=== Episode 12/400  epsilon=0.890 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 660428
+  SCM  requests  : 543540
+  Page faults    : 0
+  Total cycles   : 48051438
+  ep12 : DRAM=660428  SCM=543540  faults=0  cycles=48051438
+
+=== Episode 13/400  epsilon=0.880 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 696507
+  SCM  requests  : 507461
+  Page faults    : 0
+  Total cycles   : 46463463
+  ep13 : DRAM=696507  SCM=507461  faults=0  cycles=46463463
+
+=== Episode 14/400  epsilon=0.870 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 688922
+  SCM  requests  : 515046
+  Page faults    : 0
+  Total cycles   : 46164619
+  ep14 : DRAM=688922  SCM=515046  faults=0  cycles=46164619
+
+=== Episode 15/400  epsilon=0.860 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 715047
+  SCM  requests  : 488921
+  Page faults    : 0
+  Total cycles   : 45840515
+  ep15 : DRAM=715047  SCM=488921  faults=0  cycles=45840515
+
+=== Episode 16/400  epsilon=0.850 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 679734
+  SCM  requests  : 524234
+  Page faults    : 0
+  Total cycles   : 46996229
+  ep16 : DRAM=679734  SCM=524234  faults=0  cycles=46996229
+
+=== Episode 17/400  epsilon=0.840 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 700653
+  SCM  requests  : 503315
+  Page faults    : 0
+  Total cycles   : 46324077
+  ep17 : DRAM=700653  SCM=503315  faults=0  cycles=46324077
+
+=== Episode 18/400  epsilon=0.830 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 695360
+  SCM  requests  : 508608
+  Page faults    : 0
+  Total cycles   : 46823831
+  ep18 : DRAM=695360  SCM=508608  faults=0  cycles=46823831
+
+=== Episode 19/400  epsilon=0.820 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 726207
+  SCM  requests  : 477761
+  Page faults    : 0
+  Total cycles   : 45421092
+  ep19 : DRAM=726207  SCM=477761  faults=0  cycles=45421092
+
+=== Episode 20/400  epsilon=0.810 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 719686
+  SCM  requests  : 484282
+  Page faults    : 0
+  Total cycles   : 45732585
+  ep20 : DRAM=719686  SCM=484282  faults=0  cycles=45732585
+  [CKPT eval ep20]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1063473
+  SCM  requests  : 140495
+  Page faults    : 0
+  Total cycles   : 35426875
+
+=== Episode 21/400  epsilon=0.800 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 721136
+  SCM  requests  : 482832
+  Page faults    : 0
+  Total cycles   : 45224012
+  ep21 : DRAM=721136  SCM=482832  faults=0  cycles=45224012
+
+=== Episode 22/400  epsilon=0.790 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 714703
+  SCM  requests  : 489265
+  Page faults    : 0
+  Total cycles   : 46500756
+  ep22 : DRAM=714703  SCM=489265  faults=0  cycles=46500756
+
+=== Episode 23/400  epsilon=0.780 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 730022
+  SCM  requests  : 473946
+  Page faults    : 0
+  Total cycles   : 45233788
+  ep23 : DRAM=730022  SCM=473946  faults=0  cycles=45233788
+
+=== Episode 24/400  epsilon=0.770 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 743651
+  SCM  requests  : 460317
+  Page faults    : 0
+  Total cycles   : 45216587
+  ep24 : DRAM=743651  SCM=460317  faults=0  cycles=45216587
+
+=== Episode 25/400  epsilon=0.760 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 766504
+  SCM  requests  : 437464
+  Page faults    : 0
+  Total cycles   : 44068734
+  ep25 : DRAM=766504  SCM=437464  faults=0  cycles=44068734
+
+=== Episode 26/400  epsilon=0.750 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 760839
+  SCM  requests  : 443129
+  Page faults    : 0
+  Total cycles   : 44142117
+  ep26 : DRAM=760839  SCM=443129  faults=0  cycles=44142117
+
+=== Episode 27/400  epsilon=0.740 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 759687
+  SCM  requests  : 444281
+  Page faults    : 0
+  Total cycles   : 45111613
+  ep27 : DRAM=759687  SCM=444281  faults=0  cycles=45111613
+
+=== Episode 28/400  epsilon=0.730 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 746801
+  SCM  requests  : 457167
+  Page faults    : 0
+  Total cycles   : 45182600
+  ep28 : DRAM=746801  SCM=457167  faults=0  cycles=45182600
+
+=== Episode 29/400  epsilon=0.720 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 768453
+  SCM  requests  : 435515
+  Page faults    : 0
+  Total cycles   : 43961610
+  ep29 : DRAM=768453  SCM=435515  faults=0  cycles=43961610
+
+=== Episode 30/400  epsilon=0.710 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 757964
+  SCM  requests  : 446004
+  Page faults    : 0
+  Total cycles   : 44243931
+  ep30 : DRAM=757964  SCM=446004  faults=0  cycles=44243931
+  [CKPT eval ep30]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1119125
+  SCM  requests  : 84843
+  Page faults    : 0
+  Total cycles   : 35240655
+  [CKPT ep30] new best cycles=35240655
+
+=== Episode 31/400  epsilon=0.700 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 780238
+  SCM  requests  : 423730
+  Page faults    : 0
+  Total cycles   : 44175569
+  ep31 : DRAM=780238  SCM=423730  faults=0  cycles=44175569
+
+=== Episode 32/400  epsilon=0.690 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 792904
+  SCM  requests  : 411064
+  Page faults    : 0
+  Total cycles   : 43864467
+  ep32 : DRAM=792904  SCM=411064  faults=0  cycles=43864467
+
+=== Episode 33/400  epsilon=0.680 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 814261
+  SCM  requests  : 389707
+  Page faults    : 0
+  Total cycles   : 41861767
+  ep33 : DRAM=814261  SCM=389707  faults=0  cycles=41861767
+
+=== Episode 34/400  epsilon=0.670 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 803360
+  SCM  requests  : 400608
+  Page faults    : 0
+  Total cycles   : 42887864
+  ep34 : DRAM=803360  SCM=400608  faults=0  cycles=42887864
+
+=== Episode 35/400  epsilon=0.660 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 819599
+  SCM  requests  : 384369
+  Page faults    : 0
+  Total cycles   : 42260073
+  ep35 : DRAM=819599  SCM=384369  faults=0  cycles=42260073
+
+=== Episode 36/400  epsilon=0.650 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 796120
+  SCM  requests  : 407848
+  Page faults    : 0
+  Total cycles   : 43440229
+  ep36 : DRAM=796120  SCM=407848  faults=0  cycles=43440229
+
+=== Episode 37/400  epsilon=0.640 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 831694
+  SCM  requests  : 372274
+  Page faults    : 0
+  Total cycles   : 41837109
+  ep37 : DRAM=831694  SCM=372274  faults=0  cycles=41837109
+
+=== Episode 38/400  epsilon=0.630 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 817672
+  SCM  requests  : 386296
+  Page faults    : 0
+  Total cycles   : 42522893
+  ep38 : DRAM=817672  SCM=386296  faults=0  cycles=42522893
+
+=== Episode 39/400  epsilon=0.620 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 842744
+  SCM  requests  : 361224
+  Page faults    : 0
+  Total cycles   : 41848086
+  ep39 : DRAM=842744  SCM=361224  faults=0  cycles=41848086
+
+=== Episode 40/400  epsilon=0.610 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 845598
+  SCM  requests  : 358370
+  Page faults    : 0
+  Total cycles   : 41944482
+  ep40 : DRAM=845598  SCM=358370  faults=0  cycles=41944482
+  [CKPT eval ep40]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1144253
+  SCM  requests  : 59715
+  Page faults    : 0
+  Total cycles   : 34949811
+  [CKPT ep40] new best cycles=34949811
+
+=== Episode 41/400  epsilon=0.600 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 852132
+  SCM  requests  : 351836
+  Page faults    : 0
+  Total cycles   : 41252136
+  ep41 : DRAM=852132  SCM=351836  faults=0  cycles=41252136
+
+=== Episode 42/400  epsilon=0.590 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 841878
+  SCM  requests  : 362090
+  Page faults    : 0
+  Total cycles   : 41397729
+  ep42 : DRAM=841878  SCM=362090  faults=0  cycles=41397729
+
+=== Episode 43/400  epsilon=0.580 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 850963
+  SCM  requests  : 353005
+  Page faults    : 0
+  Total cycles   : 41402703
+  ep43 : DRAM=850963  SCM=353005  faults=0  cycles=41402703
+
+=== Episode 44/400  epsilon=0.570 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 856315
+  SCM  requests  : 347653
+  Page faults    : 0
+  Total cycles   : 41438490
+  ep44 : DRAM=856315  SCM=347653  faults=0  cycles=41438490
+
+=== Episode 45/400  epsilon=0.560 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 870053
+  SCM  requests  : 333915
+  Page faults    : 0
+  Total cycles   : 40860432
+  ep45 : DRAM=870053  SCM=333915  faults=0  cycles=40860432
+
+=== Episode 46/400  epsilon=0.550 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 890211
+  SCM  requests  : 313757
+  Page faults    : 0
+  Total cycles   : 40329342
+  ep46 : DRAM=890211  SCM=313757  faults=0  cycles=40329342
+
+=== Episode 47/400  epsilon=0.540 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 882544
+  SCM  requests  : 321424
+  Page faults    : 0
+  Total cycles   : 40555506
+  ep47 : DRAM=882544  SCM=321424  faults=0  cycles=40555506
+
+=== Episode 48/400  epsilon=0.530 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 881425
+  SCM  requests  : 322543
+  Page faults    : 0
+  Total cycles   : 40515216
+  ep48 : DRAM=881425  SCM=322543  faults=0  cycles=40515216
+
+=== Episode 49/400  epsilon=0.520 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 898292
+  SCM  requests  : 305676
+  Page faults    : 0
+  Total cycles   : 39901767
+  ep49 : DRAM=898292  SCM=305676  faults=0  cycles=39901767
+
+=== Episode 50/400  epsilon=0.510 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 903289
+  SCM  requests  : 300679
+  Page faults    : 0
+  Total cycles   : 39848031
+  ep50 : DRAM=903289  SCM=300679  faults=0  cycles=39848031
+  [CKPT eval ep50]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1158794
+  SCM  requests  : 45174
+  Page faults    : 0
+  Total cycles   : 35430399
+
+=== Episode 51/400  epsilon=0.500 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 906417
+  SCM  requests  : 297551
+  Page faults    : 0
+  Total cycles   : 39654507
+  ep51 : DRAM=906417  SCM=297551  faults=0  cycles=39654507
+
+=== Episode 52/400  epsilon=0.490 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 915917
+  SCM  requests  : 288051
+  Page faults    : 0
+  Total cycles   : 39854472
+  ep52 : DRAM=915917  SCM=288051  faults=0  cycles=39854472
+
+=== Episode 53/400  epsilon=0.480 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 900686
+  SCM  requests  : 303282
+  Page faults    : 0
+  Total cycles   : 40288674
+  ep53 : DRAM=900686  SCM=303282  faults=0  cycles=40288674
+
+=== Episode 54/400  epsilon=0.470 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 938588
+  SCM  requests  : 265380
+  Page faults    : 0
+  Total cycles   : 39023312
+  ep54 : DRAM=938588  SCM=265380  faults=0  cycles=39023312
+
+=== Episode 55/400  epsilon=0.460 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 933941
+  SCM  requests  : 270027
+  Page faults    : 0
+  Total cycles   : 39579446
+  ep55 : DRAM=933941  SCM=270027  faults=0  cycles=39579446
+
+=== Episode 56/400  epsilon=0.450 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 946069
+  SCM  requests  : 257899
+  Page faults    : 0
+  Total cycles   : 39388959
+  ep56 : DRAM=946069  SCM=257899  faults=0  cycles=39388959
+
+=== Episode 57/400  epsilon=0.440 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 917391
+  SCM  requests  : 286577
+  Page faults    : 0
+  Total cycles   : 39914205
+  ep57 : DRAM=917391  SCM=286577  faults=0  cycles=39914205
+
+=== Episode 58/400  epsilon=0.430 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 940912
+  SCM  requests  : 263056
+  Page faults    : 0
+  Total cycles   : 39381426
+  ep58 : DRAM=940912  SCM=263056  faults=0  cycles=39381426
+
+=== Episode 59/400  epsilon=0.420 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 949151
+  SCM  requests  : 254817
+  Page faults    : 0
+  Total cycles   : 39415164
+  ep59 : DRAM=949151  SCM=254817  faults=0  cycles=39415164
+
+=== Episode 60/400  epsilon=0.410 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 961622
+  SCM  requests  : 242346
+  Page faults    : 0
+  Total cycles   : 38815142
+  ep60 : DRAM=961622  SCM=242346  faults=0  cycles=38815142
+  [CKPT eval ep60]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1147440
+  SCM  requests  : 56528
+  Page faults    : 0
+  Total cycles   : 35129331
+
+=== Episode 61/400  epsilon=0.400 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 952418
+  SCM  requests  : 251550
+  Page faults    : 0
+  Total cycles   : 38902518
+  ep61 : DRAM=952418  SCM=251550  faults=0  cycles=38902518
+
+=== Episode 62/400  epsilon=0.390 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 974319
+  SCM  requests  : 229649
+  Page faults    : 0
+  Total cycles   : 38095709
+  ep62 : DRAM=974319  SCM=229649  faults=0  cycles=38095709
+
+=== Episode 63/400  epsilon=0.380 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 966241
+  SCM  requests  : 237727
+  Page faults    : 0
+  Total cycles   : 38643078
+  ep63 : DRAM=966241  SCM=237727  faults=0  cycles=38643078
+
+=== Episode 64/400  epsilon=0.370 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 964580
+  SCM  requests  : 239388
+  Page faults    : 0
+  Total cycles   : 38728263
+  ep64 : DRAM=964580  SCM=239388  faults=0  cycles=38728263
+
+=== Episode 65/400  epsilon=0.360 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 998718
+  SCM  requests  : 205250
+  Page faults    : 0
+  Total cycles   : 38146536
+  ep65 : DRAM=998718  SCM=205250  faults=0  cycles=38146536
+
+=== Episode 66/400  epsilon=0.350 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 981508
+  SCM  requests  : 222460
+  Page faults    : 0
+  Total cycles   : 38063823
+  ep66 : DRAM=981508  SCM=222460  faults=0  cycles=38063823
+
+=== Episode 67/400  epsilon=0.340 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 989613
+  SCM  requests  : 214355
+  Page faults    : 0
+  Total cycles   : 37742735
+  ep67 : DRAM=989613  SCM=214355  faults=0  cycles=37742735
+
+=== Episode 68/400  epsilon=0.330 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1010662
+  SCM  requests  : 193306
+  Page faults    : 0
+  Total cycles   : 37464870
+  ep68 : DRAM=1010662  SCM=193306  faults=0  cycles=37464870
+
+=== Episode 69/400  epsilon=0.320 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1015801
+  SCM  requests  : 188167
+  Page faults    : 0
+  Total cycles   : 37618294
+  ep69 : DRAM=1015801  SCM=188167  faults=0  cycles=37618294
+
+=== Episode 70/400  epsilon=0.310 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1015674
+  SCM  requests  : 188294
+  Page faults    : 0
+  Total cycles   : 37341474
+  ep70 : DRAM=1015674  SCM=188294  faults=0  cycles=37341474
+  [CKPT eval ep70]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1198464
+  SCM  requests  : 5504
+  Page faults    : 0
+  Total cycles   : 35272500
+
+=== Episode 71/400  epsilon=0.300 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1025442
+  SCM  requests  : 178526
+  Page faults    : 0
+  Total cycles   : 37449123
+  ep71 : DRAM=1025442  SCM=178526  faults=0  cycles=37449123
+
+=== Episode 72/400  epsilon=0.290 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1018303
+  SCM  requests  : 185665
+  Page faults    : 0
+  Total cycles   : 37561338
+  ep72 : DRAM=1018303  SCM=185665  faults=0  cycles=37561338
+
+=== Episode 73/400  epsilon=0.280 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1028950
+  SCM  requests  : 175018
+  Page faults    : 0
+  Total cycles   : 37577128
+  ep73 : DRAM=1028950  SCM=175018  faults=0  cycles=37577128
+
+=== Episode 74/400  epsilon=0.270 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1032266
+  SCM  requests  : 171702
+  Page faults    : 0
+  Total cycles   : 37129452
+  ep74 : DRAM=1032266  SCM=171702  faults=0  cycles=37129452
+
+=== Episode 75/400  epsilon=0.260 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1053686
+  SCM  requests  : 150282
+  Page faults    : 0
+  Total cycles   : 36812748
+  ep75 : DRAM=1053686  SCM=150282  faults=0  cycles=36812748
+
+=== Episode 76/400  epsilon=0.250 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1045376
+  SCM  requests  : 158592
+  Page faults    : 0
+  Total cycles   : 36888090
+  ep76 : DRAM=1045376  SCM=158592  faults=0  cycles=36888090
+
+=== Episode 77/400  epsilon=0.240 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1058301
+  SCM  requests  : 145667
+  Page faults    : 0
+  Total cycles   : 36560238
+  ep77 : DRAM=1058301  SCM=145667  faults=0  cycles=36560238
+
+=== Episode 78/400  epsilon=0.230 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1065913
+  SCM  requests  : 138055
+  Page faults    : 0
+  Total cycles   : 36616491
+  ep78 : DRAM=1065913  SCM=138055  faults=0  cycles=36616491
+
+=== Episode 79/400  epsilon=0.220 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1067025
+  SCM  requests  : 136943
+  Page faults    : 0
+  Total cycles   : 36488405
+  ep79 : DRAM=1067025  SCM=136943  faults=0  cycles=36488405
+
+=== Episode 80/400  epsilon=0.210 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1069059
+  SCM  requests  : 134909
+  Page faults    : 0
+  Total cycles   : 36695759
+  ep80 : DRAM=1069059  SCM=134909  faults=0  cycles=36695759
+  [CKPT eval ep80]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35319931
+
+=== Episode 81/400  epsilon=0.200 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1065759
+  SCM  requests  : 138209
+  Page faults    : 0
+  Total cycles   : 36290685
+  ep81 : DRAM=1065759  SCM=138209  faults=0  cycles=36290685
+
+=== Episode 82/400  epsilon=0.190 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1073778
+  SCM  requests  : 130190
+  Page faults    : 0
+  Total cycles   : 36375306
+  ep82 : DRAM=1073778  SCM=130190  faults=0  cycles=36375306
+
+=== Episode 83/400  epsilon=0.180 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1086168
+  SCM  requests  : 117800
+  Page faults    : 0
+  Total cycles   : 36279834
+  ep83 : DRAM=1086168  SCM=117800  faults=0  cycles=36279834
+
+=== Episode 84/400  epsilon=0.170 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1106899
+  SCM  requests  : 97069
+  Page faults    : 0
+  Total cycles   : 35857602
+  ep84 : DRAM=1106899  SCM=97069  faults=0  cycles=35857602
+
+=== Episode 85/400  epsilon=0.160 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1112291
+  SCM  requests  : 91677
+  Page faults    : 0
+  Total cycles   : 35923743
+  ep85 : DRAM=1112291  SCM=91677  faults=0  cycles=35923743
+
+=== Episode 86/400  epsilon=0.150 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1110854
+  SCM  requests  : 93114
+  Page faults    : 0
+  Total cycles   : 35771536
+  ep86 : DRAM=1110854  SCM=93114  faults=0  cycles=35771536
+
+=== Episode 87/400  epsilon=0.140 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1126236
+  SCM  requests  : 77732
+  Page faults    : 0
+  Total cycles   : 35567160
+  ep87 : DRAM=1126236  SCM=77732  faults=0  cycles=35567160
+
+=== Episode 88/400  epsilon=0.130 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1121056
+  SCM  requests  : 82912
+  Page faults    : 0
+  Total cycles   : 35942340
+  ep88 : DRAM=1121056  SCM=82912  faults=0  cycles=35942340
+
+=== Episode 89/400  epsilon=0.120 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1127476
+  SCM  requests  : 76492
+  Page faults    : 0
+  Total cycles   : 35703133
+  ep89 : DRAM=1127476  SCM=76492  faults=0  cycles=35703133
+
+=== Episode 90/400  epsilon=0.110 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1141410
+  SCM  requests  : 62558
+  Page faults    : 0
+  Total cycles   : 35560682
+  ep90 : DRAM=1141410  SCM=62558  faults=0  cycles=35560682
+  [CKPT eval ep90]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1201280
+  SCM  requests  : 2688
+  Page faults    : 0
+  Total cycles   : 35037993
+
+=== Episode 91/400  epsilon=0.100 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1143842
+  SCM  requests  : 60126
+  Page faults    : 0
+  Total cycles   : 35550499
+  ep91 : DRAM=1143842  SCM=60126  faults=0  cycles=35550499
+
+=== Episode 92/400  epsilon=0.090 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1135411
+  SCM  requests  : 68557
+  Page faults    : 0
+  Total cycles   : 35597967
+  ep92 : DRAM=1135411  SCM=68557  faults=0  cycles=35597967
+
+=== Episode 93/400  epsilon=0.080 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1153247
+  SCM  requests  : 50721
+  Page faults    : 0
+  Total cycles   : 35601774
+  ep93 : DRAM=1153247  SCM=50721  faults=0  cycles=35601774
+
+=== Episode 94/400  epsilon=0.070 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1157855
+  SCM  requests  : 46113
+  Page faults    : 0
+  Total cycles   : 35509692
+  ep94 : DRAM=1157855  SCM=46113  faults=0  cycles=35509692
+
+=== Episode 95/400  epsilon=0.060 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1160872
+  SCM  requests  : 43096
+  Page faults    : 0
+  Total cycles   : 35459769
+  ep95 : DRAM=1160872  SCM=43096  faults=0  cycles=35459769
+
+=== Episode 96/400  epsilon=0.050 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1171125
+  SCM  requests  : 32843
+  Page faults    : 0
+  Total cycles   : 35243285
+  ep96 : DRAM=1171125  SCM=32843  faults=0  cycles=35243285
+
+=== Episode 97/400  epsilon=0.040 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1179561
+  SCM  requests  : 24407
+  Page faults    : 0
+  Total cycles   : 35198813
+  ep97 : DRAM=1179561  SCM=24407  faults=0  cycles=35198813
+
+=== Episode 98/400  epsilon=0.030 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1187165
+  SCM  requests  : 16803
+  Page faults    : 0
+  Total cycles   : 35179742
+  ep98 : DRAM=1187165  SCM=16803  faults=0  cycles=35179742
+
+=== Episode 99/400  epsilon=0.020 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1193122
+  SCM  requests  : 10846
+  Page faults    : 0
+  Total cycles   : 35165365
+  ep99 : DRAM=1193122  SCM=10846  faults=0  cycles=35165365
+
+=== Episode 100/400  epsilon=0.010 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1197504
+  SCM  requests  : 6464
+  Page faults    : 0
+  Total cycles   : 34963615
+  ep100: DRAM=1197504  SCM=6464  faults=0  cycles=34963615
+  [CKPT eval ep100]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35302732
+
+=== Episode 101/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep101: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 102/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep102: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 103/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202752
+  SCM  requests  : 1216
+  Page faults    : 0
+  Total cycles   : 35282556
+  ep103: DRAM=1202752  SCM=1216  faults=0  cycles=35282556
+
+=== Episode 104/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35065893
+  ep104: DRAM=1203072  SCM=896  faults=0  cycles=35065893
+
+=== Episode 105/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202752
+  SCM  requests  : 1216
+  Page faults    : 0
+  Total cycles   : 35093705
+  ep105: DRAM=1202752  SCM=1216  faults=0  cycles=35093705
+
+=== Episode 106/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294806
+  ep106: DRAM=1203968  SCM=0  faults=0  cycles=35294806
+
+=== Episode 107/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35061249
+  ep107: DRAM=1203072  SCM=896  faults=0  cycles=35061249
+
+=== Episode 108/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep108: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 109/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep109: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 110/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep110: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+  [CKPT eval ep110]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+
+=== Episode 111/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep111: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 112/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep112: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 113/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep113: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 114/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202944
+  SCM  requests  : 1024
+  Page faults    : 0
+  Total cycles   : 35071689
+  ep114: DRAM=1202944  SCM=1024  faults=0  cycles=35071689
+
+=== Episode 115/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296357
+  ep115: DRAM=1203968  SCM=0  faults=0  cycles=35296357
+
+=== Episode 116/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep116: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 117/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep117: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 118/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep118: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 119/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep119: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 120/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35064402
+  ep120: DRAM=1203072  SCM=896  faults=0  cycles=35064402
+  [CKPT eval ep120]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294716
+
+=== Episode 121/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep121: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 122/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35063310
+  ep122: DRAM=1203072  SCM=896  faults=0  cycles=35063310
+
+=== Episode 123/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288197
+  ep123: DRAM=1203968  SCM=0  faults=0  cycles=35288197
+
+=== Episode 124/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep124: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 125/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep125: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 126/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep126: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 127/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202752
+  SCM  requests  : 1216
+  Page faults    : 0
+  Total cycles   : 35090306
+  ep127: DRAM=1202752  SCM=1216  faults=0  cycles=35090306
+
+=== Episode 128/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35061897
+  ep128: DRAM=1203072  SCM=896  faults=0  cycles=35061897
+
+=== Episode 129/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep129: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 130/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202944
+  SCM  requests  : 1024
+  Page faults    : 0
+  Total cycles   : 35064564
+  ep130: DRAM=1202944  SCM=1024  faults=0  cycles=35064564
+  [CKPT eval ep130]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35295553
+
+=== Episode 131/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep131: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 132/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep132: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 133/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35063310
+  ep133: DRAM=1203072  SCM=896  faults=0  cycles=35063310
+
+=== Episode 134/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep134: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 135/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1194154
+  SCM  requests  : 9814
+  Page faults    : 0
+  Total cycles   : 35336553
+  ep135: DRAM=1194154  SCM=9814  faults=0  cycles=35336553
+
+=== Episode 136/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1197112
+  SCM  requests  : 6856
+  Page faults    : 0
+  Total cycles   : 35248113
+  ep136: DRAM=1197112  SCM=6856  faults=0  cycles=35248113
+
+=== Episode 137/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202304
+  SCM  requests  : 1664
+  Page faults    : 0
+  Total cycles   : 35092764
+  ep137: DRAM=1202304  SCM=1664  faults=0  cycles=35092764
+
+=== Episode 138/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202304
+  SCM  requests  : 1664
+  Page faults    : 0
+  Total cycles   : 35142603
+  ep138: DRAM=1202304  SCM=1664  faults=0  cycles=35142603
+
+=== Episode 139/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1200245
+  SCM  requests  : 3723
+  Page faults    : 0
+  Total cycles   : 35320283
+  ep139: DRAM=1200245  SCM=3723  faults=0  cycles=35320283
+
+=== Episode 140/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35301334
+  ep140: DRAM=1203968  SCM=0  faults=0  cycles=35301334
+  [CKPT eval ep140]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+
+=== Episode 141/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep141: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 142/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202944
+  SCM  requests  : 1024
+  Page faults    : 0
+  Total cycles   : 35070378
+  ep142: DRAM=1202944  SCM=1024  faults=0  cycles=35070378
+
+=== Episode 143/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296357
+  ep143: DRAM=1203968  SCM=0  faults=0  cycles=35296357
+
+=== Episode 144/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep144: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 145/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep145: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 146/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep146: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 147/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep147: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 148/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep148: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 149/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep149: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 150/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep150: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+  [CKPT eval ep150]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+
+=== Episode 151/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep151: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 152/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep152: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 153/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep153: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 154/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep154: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 155/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep155: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 156/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep156: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 157/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep157: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 158/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep158: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 159/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep159: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 160/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep160: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+  [CKPT eval ep160]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+
+=== Episode 161/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep161: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 162/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep162: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 163/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1201664
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 35064973
+  ep163: DRAM=1201664  SCM=2304  faults=0  cycles=35064973
+
+=== Episode 164/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35295892
+  ep164: DRAM=1203968  SCM=0  faults=0  cycles=35295892
+
+=== Episode 165/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep165: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 166/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep166: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 167/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep167: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 168/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep168: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 169/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep169: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 170/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep170: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+  [CKPT eval ep170]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+
+=== Episode 171/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep171: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 172/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep172: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 173/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep173: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 174/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep174: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 175/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep175: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 176/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep176: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 177/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep177: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 178/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep178: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 179/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep179: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 180/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep180: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+  [CKPT eval ep180]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+
+=== Episode 181/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep181: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 182/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep182: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 183/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep183: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 184/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep184: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 185/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep185: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 186/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep186: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 187/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep187: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 188/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep188: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 189/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep189: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 190/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep190: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+  [CKPT eval ep190]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+
+=== Episode 191/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep191: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 192/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep192: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 193/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep193: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 194/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep194: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 195/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep195: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 196/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep196: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 197/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep197: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 198/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep198: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 199/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep199: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 200/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep200: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+  [CKPT eval ep200]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+
+=== Episode 201/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep201: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 202/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep202: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 203/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep203: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 204/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep204: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 205/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep205: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 206/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep206: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 207/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep207: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 208/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep208: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 209/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep209: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 210/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep210: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+  [CKPT eval ep210]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+
+=== Episode 211/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep211: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 212/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep212: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 213/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep213: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 214/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep214: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 215/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep215: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 216/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep216: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 217/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep217: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 218/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep218: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 219/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep219: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 220/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep220: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+  [CKPT eval ep220]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+
+=== Episode 221/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep221: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 222/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep222: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 223/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep223: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 224/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep224: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 225/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep225: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 226/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep226: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 227/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep227: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 228/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep228: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 229/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep229: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 230/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep230: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+  [CKPT eval ep230]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+
+=== Episode 231/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep231: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 232/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep232: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 233/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep233: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 234/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep234: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 235/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep235: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 236/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep236: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 237/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep237: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 238/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep238: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 239/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep239: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 240/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep240: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+  [CKPT eval ep240]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+
+=== Episode 241/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep241: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 242/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep242: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 243/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep243: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 244/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep244: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 245/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep245: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 246/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep246: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 247/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep247: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 248/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep248: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 249/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep249: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 250/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep250: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+  [CKPT eval ep250]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+
+=== Episode 251/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep251: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 252/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep252: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 253/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep253: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 254/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep254: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 255/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep255: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 256/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep256: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 257/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep257: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 258/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep258: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 259/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep259: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 260/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep260: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+  [CKPT eval ep260]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+
+=== Episode 261/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep261: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 262/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep262: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 263/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep263: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 264/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep264: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 265/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep265: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 266/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202688
+  SCM  requests  : 1280
+  Page faults    : 0
+  Total cycles   : 35134127
+  ep266: DRAM=1202688  SCM=1280  faults=0  cycles=35134127
+
+=== Episode 267/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35067717
+  ep267: DRAM=1203072  SCM=896  faults=0  cycles=35067717
+
+=== Episode 268/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep268: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 269/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294716
+  ep269: DRAM=1203968  SCM=0  faults=0  cycles=35294716
+
+=== Episode 270/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35061249
+  ep270: DRAM=1203072  SCM=896  faults=0  cycles=35061249
+  [CKPT eval ep270]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+
+=== Episode 271/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep271: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 272/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep272: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 273/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep273: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 274/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep274: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 275/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep275: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 276/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep276: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 277/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep277: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 278/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+  ep278: DRAM=1203072  SCM=896  faults=0  cycles=35062560
+
+=== Episode 279/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202176
+  SCM  requests  : 1792
+  Page faults    : 0
+  Total cycles   : 35266140
+  ep279: DRAM=1202176  SCM=1792  faults=0  cycles=35266140
+
+=== Episode 280/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35064900
+  ep280: DRAM=1203072  SCM=896  faults=0  cycles=35064900
+  [CKPT eval ep280]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35062560
+
+=== Episode 281/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202176
+  SCM  requests  : 1792
+  Page faults    : 0
+  Total cycles   : 35266140
+  ep281: DRAM=1202176  SCM=1792  faults=0  cycles=35266140
+
+=== Episode 282/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202176
+  SCM  requests  : 1792
+  Page faults    : 0
+  Total cycles   : 35268480
+  ep282: DRAM=1202176  SCM=1792  faults=0  cycles=35268480
+
+=== Episode 283/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202176
+  SCM  requests  : 1792
+  Page faults    : 0
+  Total cycles   : 35268480
+  ep283: DRAM=1202176  SCM=1792  faults=0  cycles=35268480
+
+=== Episode 284/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1200603
+  SCM  requests  : 3365
+  Page faults    : 0
+  Total cycles   : 35072316
+  ep284: DRAM=1200603  SCM=3365  faults=0  cycles=35072316
+
+=== Episode 285/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1200698
+  SCM  requests  : 3270
+  Page faults    : 0
+  Total cycles   : 35288265
+  ep285: DRAM=1200698  SCM=3270  faults=0  cycles=35288265
+
+=== Episode 286/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1196034
+  SCM  requests  : 7934
+  Page faults    : 0
+  Total cycles   : 35222539
+  ep286: DRAM=1196034  SCM=7934  faults=0  cycles=35222539
+
+=== Episode 287/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1175960
+  SCM  requests  : 28008
+  Page faults    : 0
+  Total cycles   : 35025277
+  ep287: DRAM=1175960  SCM=28008  faults=0  cycles=35025277
+
+=== Episode 288/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 998232
+  SCM  requests  : 205736
+  Page faults    : 0
+  Total cycles   : 38414565
+  ep288: DRAM=998232  SCM=205736  faults=0  cycles=38414565
+
+=== Episode 289/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1115896
+  SCM  requests  : 88072
+  Page faults    : 0
+  Total cycles   : 35427459
+  ep289: DRAM=1115896  SCM=88072  faults=0  cycles=35427459
+
+=== Episode 290/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1130750
+  SCM  requests  : 73218
+  Page faults    : 0
+  Total cycles   : 35377581
+  ep290: DRAM=1130750  SCM=73218  faults=0  cycles=35377581
+  [CKPT eval ep290]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1140031
+  SCM  requests  : 63937
+  Page faults    : 0
+  Total cycles   : 35184816
+
+=== Episode 291/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1171252
+  SCM  requests  : 32716
+  Page faults    : 0
+  Total cycles   : 35105097
+  ep291: DRAM=1171252  SCM=32716  faults=0  cycles=35105097
+
+=== Episode 292/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1179343
+  SCM  requests  : 24625
+  Page faults    : 0
+  Total cycles   : 34960497
+  ep292: DRAM=1179343  SCM=24625  faults=0  cycles=34960497
+
+=== Episode 293/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1152264
+  SCM  requests  : 51704
+  Page faults    : 0
+  Total cycles   : 35228578
+  ep293: DRAM=1152264  SCM=51704  faults=0  cycles=35228578
+
+=== Episode 294/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1178041
+  SCM  requests  : 25927
+  Page faults    : 0
+  Total cycles   : 34954868
+  ep294: DRAM=1178041  SCM=25927  faults=0  cycles=34954868
+
+=== Episode 295/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1186979
+  SCM  requests  : 16989
+  Page faults    : 0
+  Total cycles   : 35045121
+  ep295: DRAM=1186979  SCM=16989  faults=0  cycles=35045121
+
+=== Episode 296/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1198986
+  SCM  requests  : 4982
+  Page faults    : 0
+  Total cycles   : 35068751
+  ep296: DRAM=1198986  SCM=4982  faults=0  cycles=35068751
+
+=== Episode 297/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203584
+  SCM  requests  : 384
+  Page faults    : 0
+  Total cycles   : 35263577
+  ep297: DRAM=1203584  SCM=384  faults=0  cycles=35263577
+
+=== Episode 298/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1190555
+  SCM  requests  : 13413
+  Page faults    : 0
+  Total cycles   : 35132049
+  ep298: DRAM=1190555  SCM=13413  faults=0  cycles=35132049
+
+=== Episode 299/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1186200
+  SCM  requests  : 17768
+  Page faults    : 0
+  Total cycles   : 35085846
+  ep299: DRAM=1186200  SCM=17768  faults=0  cycles=35085846
+
+=== Episode 300/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1166422
+  SCM  requests  : 37546
+  Page faults    : 0
+  Total cycles   : 35300278
+  ep300: DRAM=1166422  SCM=37546  faults=0  cycles=35300278
+  [CKPT eval ep300]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1193162
+  SCM  requests  : 10806
+  Page faults    : 0
+  Total cycles   : 35047824
+
+=== Episode 301/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1159538
+  SCM  requests  : 44430
+  Page faults    : 0
+  Total cycles   : 35209371
+  ep301: DRAM=1159538  SCM=44430  faults=0  cycles=35209371
+
+=== Episode 302/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1139821
+  SCM  requests  : 64147
+  Page faults    : 0
+  Total cycles   : 35567584
+  ep302: DRAM=1139821  SCM=64147  faults=0  cycles=35567584
+
+=== Episode 303/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1178105
+  SCM  requests  : 25863
+  Page faults    : 0
+  Total cycles   : 35439468
+  ep303: DRAM=1178105  SCM=25863  faults=0  cycles=35439468
+
+=== Episode 304/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35301364
+  ep304: DRAM=1203968  SCM=0  faults=0  cycles=35301364
+
+=== Episode 305/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep305: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 306/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep306: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 307/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep307: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 308/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep308: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 309/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep309: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 310/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep310: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+  [CKPT eval ep310]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+
+=== Episode 311/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep311: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 312/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep312: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 313/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep313: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 314/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep314: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 315/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1200288
+  SCM  requests  : 3680
+  Page faults    : 0
+  Total cycles   : 35039258
+  ep315: DRAM=1200288  SCM=3680  faults=0  cycles=35039258
+
+=== Episode 316/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1190613
+  SCM  requests  : 13355
+  Page faults    : 0
+  Total cycles   : 35308371
+  ep316: DRAM=1190613  SCM=13355  faults=0  cycles=35308371
+
+=== Episode 317/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1177860
+  SCM  requests  : 26108
+  Page faults    : 0
+  Total cycles   : 35236374
+  ep317: DRAM=1177860  SCM=26108  faults=0  cycles=35236374
+
+=== Episode 318/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1175838
+  SCM  requests  : 28130
+  Page faults    : 0
+  Total cycles   : 35516559
+  ep318: DRAM=1175838  SCM=28130  faults=0  cycles=35516559
+
+=== Episode 319/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1166599
+  SCM  requests  : 37369
+  Page faults    : 0
+  Total cycles   : 35291679
+  ep319: DRAM=1166599  SCM=37369  faults=0  cycles=35291679
+
+=== Episode 320/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1195631
+  SCM  requests  : 8337
+  Page faults    : 0
+  Total cycles   : 35380498
+  ep320: DRAM=1195631  SCM=8337  faults=0  cycles=35380498
+  [CKPT eval ep320]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35293819
+
+=== Episode 321/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep321: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 322/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep322: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 323/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep323: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 324/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep324: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 325/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep325: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 326/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep326: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 327/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep327: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 328/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep328: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 329/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep329: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 330/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep330: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+  [CKPT eval ep330]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203184
+  SCM  requests  : 784
+  Page faults    : 0
+  Total cycles   : 35025179
+
+=== Episode 331/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1201175
+  SCM  requests  : 2793
+  Page faults    : 0
+  Total cycles   : 35322099
+  ep331: DRAM=1201175  SCM=2793  faults=0  cycles=35322099
+
+=== Episode 332/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1197530
+  SCM  requests  : 6438
+  Page faults    : 0
+  Total cycles   : 35363541
+  ep332: DRAM=1197530  SCM=6438  faults=0  cycles=35363541
+
+=== Episode 333/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35297581
+  ep333: DRAM=1203968  SCM=0  faults=0  cycles=35297581
+
+=== Episode 334/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep334: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 335/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1198563
+  SCM  requests  : 5405
+  Page faults    : 0
+  Total cycles   : 35376681
+  ep335: DRAM=1198563  SCM=5405  faults=0  cycles=35376681
+
+=== Episode 336/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35300677
+  ep336: DRAM=1203968  SCM=0  faults=0  cycles=35300677
+
+=== Episode 337/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep337: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 338/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203184
+  SCM  requests  : 784
+  Page faults    : 0
+  Total cycles   : 35025179
+  ep338: DRAM=1203184  SCM=784  faults=0  cycles=35025179
+
+=== Episode 339/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296501
+  ep339: DRAM=1203968  SCM=0  faults=0  cycles=35296501
+
+=== Episode 340/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep340: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+  [CKPT eval ep340]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+
+=== Episode 341/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep341: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 342/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep342: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 343/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep343: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 344/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep344: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 345/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep345: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 346/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep346: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 347/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1199485
+  SCM  requests  : 4483
+  Page faults    : 0
+  Total cycles   : 35349842
+  ep347: DRAM=1199485  SCM=4483  faults=0  cycles=35349842
+
+=== Episode 348/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35299438
+  ep348: DRAM=1203968  SCM=0  faults=0  cycles=35299438
+
+=== Episode 349/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep349: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 350/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203072
+  SCM  requests  : 896
+  Page faults    : 0
+  Total cycles   : 35000478
+  ep350: DRAM=1203072  SCM=896  faults=0  cycles=35000478
+  [CKPT eval ep350]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294869
+
+=== Episode 351/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep351: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 352/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep352: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 353/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep353: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 354/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep354: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 355/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep355: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 356/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep356: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 357/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep357: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 358/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep358: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 359/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep359: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 360/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep360: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+  [CKPT eval ep360]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+
+=== Episode 361/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep361: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 362/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep362: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 363/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep363: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 364/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep364: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 365/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep365: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 366/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep366: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 367/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep367: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 368/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep368: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 369/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep369: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 370/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep370: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+  [CKPT eval ep370]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+
+=== Episode 371/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep371: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 372/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203501
+  SCM  requests  : 467
+  Page faults    : 0
+  Total cycles   : 35002834
+  ep372: DRAM=1203501  SCM=467  faults=0  cycles=35002834
+
+=== Episode 373/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35292511
+  ep373: DRAM=1203968  SCM=0  faults=0  cycles=35292511
+
+=== Episode 374/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep374: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 375/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep375: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 376/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep376: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 377/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep377: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 378/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep378: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 379/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep379: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 380/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep380: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+  [CKPT eval ep380]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+
+=== Episode 381/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep381: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 382/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep382: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 383/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203008
+  SCM  requests  : 960
+  Page faults    : 0
+  Total cycles   : 35278863
+  ep383: DRAM=1203008  SCM=960  faults=0  cycles=35278863
+
+=== Episode 384/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35287924
+  ep384: DRAM=1203968  SCM=0  faults=0  cycles=35287924
+
+=== Episode 385/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep385: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 386/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep386: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 387/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep387: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 388/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep388: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 389/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep389: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 390/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1202720
+  SCM  requests  : 1248
+  Page faults    : 0
+  Total cycles   : 35301452
+  ep390: DRAM=1202720  SCM=1248  faults=0  cycles=35301452
+  [CKPT eval ep390]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35301028
+
+=== Episode 391/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep391: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 392/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep392: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 393/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep393: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 394/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203024
+  SCM  requests  : 944
+  Page faults    : 0
+  Total cycles   : 35029649
+  ep394: DRAM=1203024  SCM=944  faults=0  cycles=35029649
+
+=== Episode 395/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35301391
+  ep395: DRAM=1203968  SCM=0  faults=0  cycles=35301391
+
+=== Episode 396/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep396: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 397/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep397: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+
+=== Episode 398/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  ep398: DRAM=1203968  SCM=0  faults=0  cycles=35294815
+
+=== Episode 399/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35288947
+  ep399: DRAM=1203968  SCM=0  faults=0  cycles=35288947
+
+=== Episode 400/400  epsilon=0.000 ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35296558
+  ep400: DRAM=1203968  SCM=0  faults=0  cycles=35296558
+  [CKPT eval ep400]
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1203968
+  SCM  requests  : 0
+  Page faults    : 0
+  Total cycles   : 35294815
+  [CKPT] restored best network from ep40 (cycles=34949811)
+
+=== Evaluation (epsilon=0, best checkpoint) ===
+tracenum: 1
+trace_list[0]: ./cputraces_decompressed/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 1083660
+  SCM  requests  : 120308
+  Page faults    : 0
+  Total cycles   : 35558766
+  [EVAL] DRAM=1083660  SCM=120308  faults=0  cycles=35558766  avg_lat=65.96
+DEBUG: before printall
+DEBUG: after printall
+DEBUG: after delete
+DQN weights saved to dqn_weights_DDR4_HMM_32MB_436.cactusADM.bin
+
+=== DQN Agent Summary ===
+  Episodes        : 400
+  Final epsilon   : 0.000
+  Train steps     : 3436073
+  Total decisions : 3436272
+  DRAM decisions  : 3228670
+  SCM  decisions  : 207602
+  Buffer size     : 5000
+  Best ep/cycles  : 40 / 34949811
+Simulation done. Statistics written to ./results/hmm-32MB/dqn/436.cactusADM.stats

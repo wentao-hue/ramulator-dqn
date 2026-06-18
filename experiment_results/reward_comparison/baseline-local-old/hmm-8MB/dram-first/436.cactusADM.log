@@ -1,0 +1,19 @@
+
+=== Episode 1/1  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/436.cactusADM
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 1203968
+  DRAM requests  : 642771
+  SCM  requests  : 561197
+  Page faults    : 0
+  Total cycles   : 38240526
+  ep1  : DRAM=642771  SCM=561197  faults=0  cycles=38240526
+DEBUG: before printall
+DEBUG: after printall
+DEBUG: after delete
+Simulation done. Statistics written to ./results/hmm-8MB/dram-first/436.cactusADM.stats

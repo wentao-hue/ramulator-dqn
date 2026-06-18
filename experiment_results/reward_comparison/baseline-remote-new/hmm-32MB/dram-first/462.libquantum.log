@@ -1,0 +1,1504 @@
+
+=== Episode 1/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep1  : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 2/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep2  : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 3/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep3  : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 4/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep4  : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 5/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep5  : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 6/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep6  : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 7/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep7  : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 8/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep8  : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 9/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep9  : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 10/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep10 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 11/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep11 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 12/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep12 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 13/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep13 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 14/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep14 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 15/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep15 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 16/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep16 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 17/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep17 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 18/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep18 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 19/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep19 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 20/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep20 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 21/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep21 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 22/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep22 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 23/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep23 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 24/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep24 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 25/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep25 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 26/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep26 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 27/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep27 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 28/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep28 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 29/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep29 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 30/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep30 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 31/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep31 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 32/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep32 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 33/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep33 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 34/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep34 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 35/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep35 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 36/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep36 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 37/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep37 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 38/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep38 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 39/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep39 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 40/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep40 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 41/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep41 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 42/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep42 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 43/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep43 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 44/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep44 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 45/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep45 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 46/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep46 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 47/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep47 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 48/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep48 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 49/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep49 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 50/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep50 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 51/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep51 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 52/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep52 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 53/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep53 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 54/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep54 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 55/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep55 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 56/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep56 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 57/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep57 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 58/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep58 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 59/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep59 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 60/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep60 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 61/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep61 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 62/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep62 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 63/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep63 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 64/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep64 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 65/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep65 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 66/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep66 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 67/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep67 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 68/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep68 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 69/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep69 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 70/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep70 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 71/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep71 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 72/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep72 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 73/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep73 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 74/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep74 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 75/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep75 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 76/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep76 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 77/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep77 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 78/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep78 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 79/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep79 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 80/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep80 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 81/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep81 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 82/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep82 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 83/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep83 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 84/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep84 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 85/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep85 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 86/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep86 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 87/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep87 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 88/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep88 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 89/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep89 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 90/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep90 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 91/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep91 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 92/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep92 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 93/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep93 : DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+
+=== Episode 94/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46792032
+  ep94 : DRAM=6340721  SCM=2304  faults=0  cycles=46792032
+
+=== Episode 95/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791699
+  ep95 : DRAM=6340721  SCM=2304  faults=0  cycles=46791699
+
+=== Episode 96/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791807
+  ep96 : DRAM=6340721  SCM=2304  faults=0  cycles=46791807
+
+=== Episode 97/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46793007
+  ep97 : DRAM=6340721  SCM=2304  faults=0  cycles=46793007
+
+=== Episode 98/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791924
+  ep98 : DRAM=6340721  SCM=2304  faults=0  cycles=46791924
+
+=== Episode 99/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791675
+  ep99 : DRAM=6340721  SCM=2304  faults=0  cycles=46791675
+
+=== Episode 100/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/462.libquantum
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 6343025
+  DRAM requests  : 6340721
+  SCM  requests  : 2304
+  Page faults    : 0
+  Total cycles   : 46791696
+  ep100: DRAM=6340721  SCM=2304  faults=0  cycles=46791696
+DEBUG: before printall
+DEBUG: after printall
+DEBUG: after delete
+Simulation done. Statistics written to ./results/hmm-32MB/dram-first/462.libquantum.stats

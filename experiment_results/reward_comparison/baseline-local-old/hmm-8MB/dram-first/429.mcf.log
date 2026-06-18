@@ -1,0 +1,28 @@
+
+=== Episode 1/1  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/429.mcf
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+CPU heartbeat, cycles: 300000000 
+CPU heartbeat, cycles: 350000000 
+CPU heartbeat, cycles: 400000000 
+CPU heartbeat, cycles: 450000000 
+CPU heartbeat, cycles: 500000000 
+CPU heartbeat, cycles: 550000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 17988479
+  DRAM requests  : 10043822
+  SCM  requests  : 6871282
+  Page faults    : 0
+  Total cycles   : 221051284
+  ep1  : DRAM=10043822  SCM=6871282  faults=0  cycles=221051284
+DEBUG: before printall
+DEBUG: after printall
+DEBUG: after delete
+Simulation done. Statistics written to ./results/hmm-8MB/dram-first/429.mcf.stats

@@ -249,7 +249,8 @@ Hybrid Main Memory systems (DRAM tier + SCM tier).
 | `src/HMMMemory.h` | HMM memory controller with DQN/PARL/baseline policy dispatch |
 | `src/Main.cpp` | Episode loop, checkpoint, config injection |
 | `configs/HMM-{8,16,32,64}MB.cfg` | DQN configs with tuned hyperparameters |
-| `configs/HMM-{8,16,32,64}MB-v3.cfg` | Extended training (800 ep) for omnetpp/astar |
+| `run_dqn_ema_reward.sh` | Full DQN rerun script for the EMA-pressure reward |
+| `gen_reward_sweep_configs.py`, `run_reward_sweep.sh` | Fine sweep for the EMA reward parameters |
 
 ### Build
 
@@ -276,7 +277,11 @@ done
 ### Run Experiments
 
 ```bash
-# DQN (4 sizes × 8 workloads = 32 experiments, 400 episodes each)
+# DQN with EMA-pressure reward
+# 4 sizes × 8 workloads = 32 experiments, 400 episodes each
+./run_dqn_ema_reward.sh
+
+# Legacy DQN runner using the same HMM configs
 ./run_dqn.sh
 
 # Baselines (dram-first / random / round-robin / parl / limited / unlimited)
@@ -293,7 +298,7 @@ done
 python3 gen_hptune_configs.py    # generate L81 OA configs
 ./run_hptune.sh                  # 81 experiments on soplex
 
-python3 gen_reward_sweep_configs.py   # 11×11 reward sweep
+python3 gen_reward_sweep_configs.py   # 55-run β × γ_ema reward sweep
 ./run_reward_sweep.sh
 ```
 
@@ -310,6 +315,18 @@ python3 gen_reward_sweep_configs.py   # 11×11 reward sweep
 ### Tuned Hyperparameters
 
 ```
-lr=1e-4  γ=0.9  batch=32  buf=5000  α=10  β=0  γ_r=0.01
+lr=1e-4  γ=0.9  batch=32  buf=5000  α=10  β=0.05  γ_ema=0.99
 epsilon_decay=0.01  target_freq=100  episodes=400
 ```
+
+### DQN Reward
+
+The current DQN reward combines latency benefit with an EMA-based DRAM pressure
+penalty:
+
+```
+R_t = α / L_t - β * log(1 + E_t / (H_t + 1))
+```
+
+where `E_t` is the EMA of per-step DRAM eviction events and `H_t` is the EMA of
+DRAM-served accesses. The EMA decay is controlled by `reward_ema_gamma`.

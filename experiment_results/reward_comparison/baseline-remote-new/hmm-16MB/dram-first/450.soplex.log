@@ -1,0 +1,1804 @@
+
+=== Episode 1/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553295
+  DRAM requests  : 7534299
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 97084015
+  ep1  : DRAM=7534299  SCM=1010160  faults=0  cycles=97084015
+
+=== Episode 2/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8555222
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96963625
+  ep2  : DRAM=7534300  SCM=1010160  faults=0  cycles=96963625
+
+=== Episode 3/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep3  : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 4/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep4  : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 5/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep5  : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 6/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep6  : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 7/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep7  : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 8/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep8  : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 9/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep9  : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 10/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep10 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 11/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep11 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 12/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep12 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 13/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep13 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 14/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep14 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 15/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep15 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 16/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep16 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 17/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep17 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 18/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep18 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 19/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep19 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 20/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep20 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 21/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep21 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 22/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep22 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 23/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep23 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 24/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep24 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 25/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep25 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 26/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep26 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 27/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep27 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 28/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep28 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 29/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep29 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 30/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep30 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 31/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep31 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 32/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep32 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 33/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep33 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 34/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep34 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 35/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep35 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 36/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep36 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 37/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep37 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 38/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep38 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 39/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep39 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 40/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep40 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 41/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep41 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 42/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep42 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 43/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep43 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 44/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep44 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 45/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep45 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 46/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep46 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 47/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep47 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 48/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep48 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 49/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep49 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 50/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep50 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 51/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep51 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 52/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep52 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 53/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep53 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 54/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep54 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 55/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep55 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 56/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep56 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 57/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep57 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 58/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep58 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 59/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep59 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 60/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep60 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 61/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep61 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 62/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep62 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 63/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep63 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 64/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep64 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 65/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep65 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 66/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep66 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 67/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep67 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 68/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep68 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 69/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep69 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 70/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep70 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 71/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep71 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 72/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep72 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 73/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep73 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 74/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep74 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 75/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep75 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 76/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep76 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 77/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep77 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 78/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep78 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 79/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep79 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 80/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep80 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 81/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep81 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 82/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep82 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 83/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep83 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 84/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep84 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 85/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep85 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 86/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep86 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 87/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep87 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 88/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep88 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 89/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep89 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 90/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep90 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 91/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep91 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 92/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep92 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 93/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep93 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 94/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep94 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 95/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep95 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 96/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep96 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 97/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep97 : DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+
+=== Episode 98/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8556761
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96958000
+  ep98 : DRAM=7534300  SCM=1010160  faults=0  cycles=96958000
+
+=== Episode 99/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8554998
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96933721
+  ep99 : DRAM=7534300  SCM=1010160  faults=0  cycles=96933721
+
+=== Episode 100/100  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/450.soplex
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+CPU heartbeat, cycles: 250000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 8553219
+  DRAM requests  : 7534300
+  SCM  requests  : 1010160
+  Page faults    : 0
+  Total cycles   : 96970279
+  ep100: DRAM=7534300  SCM=1010160  faults=0  cycles=96970279
+DEBUG: before printall
+DEBUG: after printall
+DEBUG: after delete
+Simulation done. Statistics written to ./results/hmm-16MB/dram-first/450.soplex.stats

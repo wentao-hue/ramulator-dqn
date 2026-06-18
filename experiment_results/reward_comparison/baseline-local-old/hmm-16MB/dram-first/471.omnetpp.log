@@ -1,0 +1,21 @@
+
+=== Episode 1/1  policy=dram-first ===
+tracenum: 1
+trace_list[0]: ./cputraces/471.omnetpp
+Warmup complete! Resetting stats...
+Starting the simulation...
+CPU heartbeat, cycles: 50000000 
+CPU heartbeat, cycles: 100000000 
+CPU heartbeat, cycles: 150000000 
+CPU heartbeat, cycles: 200000000 
+=== HMM CPU Simulation Results ===
+  Total requests : 3985183
+  DRAM requests  : 723751
+  SCM  requests  : 3260582
+  Page faults    : 0
+  Total cycles   : 76810188
+  ep1  : DRAM=723751  SCM=3260582  faults=0  cycles=76810188
+DEBUG: before printall
+DEBUG: after printall
+DEBUG: after delete
+Simulation done. Statistics written to ./results/hmm-16MB/dram-first/471.omnetpp.stats
